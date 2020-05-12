@@ -1,1 +1,1 @@
-Director
+`Director` is an entity that controls the behavior of `UITableView` or `UICollectionView` see []
