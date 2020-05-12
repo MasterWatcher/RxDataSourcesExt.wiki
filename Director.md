@@ -5,7 +5,7 @@
 ```swift
 let director = TableDirector()
 
- sections
+ Observable.just(sections)
     .bind(to: tableView.rx.items(director: director))
     .disposed(by: disposeBag)
  tableView.rx.setDelegate(director)
