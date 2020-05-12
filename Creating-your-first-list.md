@@ -94,3 +94,7 @@ let director = CollectionDirector()
  collectionView.rx.setDelegate(director)
     .disposed(by: disposeBag)
 ```
+
+### Events
+
+If you want to process some event in a cell check [[Events in Cells|Events in Cells]]
