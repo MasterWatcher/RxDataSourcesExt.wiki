@@ -32,9 +32,7 @@ class EmbedCollectionCell: UITableViewCell, ConfigurableCell, CollectionContaina
 For processing events in a nested collection view `TableDirector` has some methods similar to `func cellCreated()` (see [[Events in Cells|Events in Cells]] for details).
 
 ```swift
- director.rx.nestedCellCreated(ButtonCollectionCell.self, in: EmbedCollectionCell.self) { $0.button.rx.tap }
-            .subscribe(onNext: { _ in
- 
-            })
-            .disposed(by: disposeBag)
+director.rx.nestedCellCreated(ButtonCollectionCell.self, in: EmbedCollectionCell.self) { $0.button.rx.tap }
+    .subscribe()
+    .disposed(by: disposeBag)
 ```
