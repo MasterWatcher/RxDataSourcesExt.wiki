@@ -39,7 +39,7 @@ Then just create `TableDirector` and subscribe to sections using it. Also, don't
 ```swift
 let director = TableDirector()
 
- sections
+ Observable.just(sections)
     .bind(to: tableView.rx.items(director: director))
     .disposed(by: disposeBag)
  tableView.rx.setDelegate(director)
@@ -88,7 +88,7 @@ And subscribe to sections using `CollectionDirector`.
 ```swift
 let director = CollectionDirector()
 
- sections
+ Observable.just(sections)
     .bind(to: collectionView.rx.items(director: director))
     .disposed(by: disposeBag)
  collectionView.rx.setDelegate(director)
