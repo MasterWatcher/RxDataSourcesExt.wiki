@@ -1,0 +1,1 @@
+RxDataSourcesExt lets you process any event in a cell in a convenient way.
